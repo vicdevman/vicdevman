@@ -86,7 +86,7 @@ A comprehensive cryptocurrency portfolio management app allowing users to track 
 
 Let’s turn your vision into something amazing.
 
-- **Website:** [vicdevman.dev](https://vicdevman.dev)
+- **Website:** [vicdevman.dev](https://vicdevman.com)
 - **Timezone:** UTC+1 (Flexible to global teams)
 
 
