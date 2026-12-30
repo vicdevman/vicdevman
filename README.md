@@ -4,7 +4,7 @@
   <p>I engineer accessible, intelligent experiences for the web.</p>
   
   <p>
-    <a href="https://vicdevman.dev" target="_blank">Portfolio</a>
+    <a href="https://vicdevman.com" target="_blank">Portfolio</a>
   </p>
 
   <div>
